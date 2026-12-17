@@ -1,0 +1,50 @@
+# .NET build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+publish/
+
+# IDEs and editor state
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.pfx
+*.key
+*.pem
+
+# Local databases and application data
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+logs/
+*.log
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.old
+.setup-backups/
+
+# Python tooling
+__pycache__/
+.venv/
+venv/
+.pytest_cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

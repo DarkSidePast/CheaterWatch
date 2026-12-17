@@ -1,0 +1,21 @@
+﻿{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "CheaterWatch: Build",
+      "type": "process",
+      "command": "dotnet",
+      "args": ["build", "CheaterWatch.sln"],
+      "group": "build",
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "CheaterWatch: Test",
+      "type": "process",
+      "command": "dotnet",
+      "args": ["test", "CheaterWatch.sln"],
+      "group": "test",
+      "problemMatcher": "$msCompile"
+    }
+  ]
+}

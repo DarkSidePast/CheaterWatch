@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\CheaterWatch.Core\CheaterWatch.Core.csproj" />
+    <ProjectReference Include="..\CheaterWatch.Infrastructure\CheaterWatch.Infrastructure.csproj" />
+    <ProjectReference Include="..\CheaterWatch.Integrations.Siege\CheaterWatch.Integrations.Siege.csproj" />
+    <ProjectReference Include="..\CheaterWatch.Integrations.Roblox\CheaterWatch.Integrations.Roblox.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+</Project>
