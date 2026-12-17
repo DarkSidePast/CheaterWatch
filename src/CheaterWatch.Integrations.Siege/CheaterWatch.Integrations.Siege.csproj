@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <ItemGroup>
-    <ProjectReference Include="..\CheaterWatch.Core\CheaterWatch.Core.csproj" />
+    <ProjectReference Include="..\CheaterWatch.Application\CheaterWatch.Application.csproj" />
   </ItemGroup>
 
   <PropertyGroup>

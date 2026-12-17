@@ -8,7 +8,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="coverlet.collector" Version="6.0.4" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
     <PackageReference Include="xunit" Version="2.9.3" />
     <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
@@ -19,7 +18,11 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\..\src\CheaterWatch.Application\CheaterWatch.Application.csproj" />
     <ProjectReference Include="..\..\src\CheaterWatch.Core\CheaterWatch.Core.csproj" />
+    <ProjectReference Include="..\..\src\CheaterWatch.Infrastructure\CheaterWatch.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\CheaterWatch.Integrations.Roblox\CheaterWatch.Integrations.Roblox.csproj" />
+    <ProjectReference Include="..\..\src\CheaterWatch.Integrations.Siege\CheaterWatch.Integrations.Siege.csproj" />
   </ItemGroup>
 
 </Project>

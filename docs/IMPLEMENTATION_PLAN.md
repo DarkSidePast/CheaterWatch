@@ -1,16 +1,16 @@
 ﻿# CheaterWatch Implementation Plan
 
 ## Phase 1 — Foundation
-- [ ] Solution and project structure
-- [ ] WPF startup
-- [ ] Dependency injection
-- [ ] MVVM
-- [ ] Logging
-- [ ] SQLite
-- [ ] Unit tests
+- [x] Solution and project structure
+- [x] WPF startup
+- [x] Dependency injection
+- [x] MVVM
+- [x] Logging
+- [x] SQLite
+- [x] Unit tests
 
 ## Phase 2 — Evidence
-- [ ] Evidence records
+- [x] Evidence records
 - [ ] Local evidence storage
 - [ ] Integrity metadata
 - [ ] Session timeline
@@ -22,9 +22,10 @@
 - [ ] Siege session supervision where supported
 - [ ] Manual evidence import
 - [ ] Session association
+- Process classifiers, opt-in monitoring controls, and persisted session lifecycle are implemented; validate against installed games before marking detection complete.
 
 ## Phase 4 — Dashboard
-- [ ] Professional expanded dashboard
+- [x] Professional expanded dashboard
 - [ ] Session overview
 - [ ] Evidence explorer
 - [ ] Assessment workflow
